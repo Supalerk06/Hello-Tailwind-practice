@@ -3,7 +3,7 @@
 import ProfileCard from "./assets/components/ProfileCard.vue";
 import PoomProfileImg from "../public/img/profile/PoomProfile.jpg"
 import LuckyProfileImg from "../public/img/profile/LuckyProfile.jpg"
-import MixProfileImg from "../public/img/profile/MixProfile.jpg"
+import AungProfileImg from "../public/img/profile/AungProfile.jpg"
 import bg1Img from "../public/img/bg/bg1.jpg"
 import bg2Img from "../public/img/bg/bg2.jpg"
 import bg3Img from "../public/img/bg/bg3.png"
@@ -12,7 +12,7 @@ import bg3Img from "../public/img/bg/bg3.png"
 
 <template>
   <div
-  class="flex flex-col py-4 md:flex-row
+  class="flex flex-col py-4 lg:flex-row
          items-center justify-center
          gap-8 min-h-screen
          bg-gradient-to-br from-green-400 to-sky-400"
@@ -27,7 +27,7 @@ import bg3Img from "../public/img/bg/bg3.png"
     projects="1M"
     IG="https://www.instagram.com/lucky_.05._/"
     facebook="https://www.facebook.com/jackrapong.kornpinwong"
-    linkedin=""
+    linkedin="https://www.linkedin.com/in/jackapong-karapinvong-24434b3a9/"
   />
 
   <ProfileCard
@@ -37,23 +37,23 @@ import bg3Img from "../public/img/bg/bg3.png"
     subheading="SIT30,KMUTT"
     followers="434"
     following="2.1K"
-    projects="12"
+    projects="21"
     IG="https://www.instagram.com/_spkpoom/"
     facebook="https://www.facebook.com/supalerk.kamolnetr"
-    linkedin=""
+    linkedin="https://www.linkedin.com/in/supalerk-kamolnetr-b525663a5/"
   />
 
   <ProfileCard
-    name="Natthasith Boonheng"
-    :profileimg="MixProfileImg"
+    name="Yuttapoom Haphanom"
+    :profileimg="AungProfileImg"
     :background="bg1Img"
-    subheading="BKK,KMUTT"
-    followers="700"
+    subheading="Student , BKK , KMUTT"
+    followers="742"
     following="441"
     projects="1.2K"
-    IG="https://www.instagram.com/mix_nsth_/"
-    facebook="https://www.facebook.com/natthasith.boonheng.1"
-    linkedin=""
+    IG="https://www.instagram.com/aung.haphanom/"
+    facebook="https://www.facebook.com/auunng"
+    linkedin="https://www.linkedin.com/in/yuttapoom-h-b6387b285/"
   />
   </div>
 </template>

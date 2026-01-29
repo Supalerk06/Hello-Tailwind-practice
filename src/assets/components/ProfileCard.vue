@@ -41,13 +41,13 @@ defineProps([
     </div>
 
     <div class="flex items-center justify-center gap-1 mb-2">
-        <a :href="facebook" class="rounded-2xl p-1 hover:bg-gray-300 hover:scale-110 duration-500 ">
+        <a :href="facebook" class="rounded-2xl p-1 hover:bg-gray-300 hover:scale-110 duration-500" target="_blank">
           <img src="https://www.svgrepo.com/show/503338/facebook.svg" class="max-w-11 max-h-11" alt="">
         </a>
-        <a :href=IG class="rounded-2xl p-1 hover:bg-gray-300 hover:scale-110 duration-500 ">
+        <a :href=IG class="rounded-2xl p-1 hover:bg-gray-300 hover:scale-110 duration-500" target="_blank">
           <img src="https://www.svgrepo.com/show/521711/instagram.svg" class="max-w-11 max-h-11"  alt="">
         </a> 
-        <a :href="linkedin" class="rounded-2xl p-1 hover:bg-gray-300 hover:scale-110 duration-500 ">
+        <a :href="linkedin" class="rounded-2xl p-1 hover:bg-gray-300 hover:scale-110 duration-500" target="_blank">
           <img src="https://www.svgrepo.com/show/473701/linkedin.svg" class="max-w-11 max-h-11" alt="">
         </a>
     </div>
